@@ -2,43 +2,52 @@
 title: "How to Import Settlements"
 slug: "how-to-import-settlements"
 tags: [Settlements, Getting Started]
-summary: "How to download a settlement CSV from MyGroundBiz and import it into your HaldiTech account."
+summary: "Upload your weekly FedEx settlement CSV file into HaldiTech from the FedEx Settlements page or the dashboard."
 freshdesk_id: 150000177201
-published: true
 ---
 
 # How to Import Settlements
 
-## Step 1. Sign in to MyGroundBiz.
+Each week, import your FedEx settlement file so that week's linehaul, spots, miles and deductions show up across HaldiTech.
 
-First, go to your MyGroundBiz Portal and sign in.
+**Before you start:** have the settlement saved on your computer as a **CSV file** from MyGroundBiz. If you haven't downloaded it yet, see [How to Download CSV Settlement Files from MyGroundBiz](/support/how-to-download-csv-settlement-files-from-mygroundbiz).
 
-![MyGroundBiz Portal sign in](img-1.png)
+## Step 1. Open the FedEx Settlements page.
 
-## Step 2. Open Settlement Statements.
+In the left menu, open **Settlements** and click **FedEx Settlements**. Your settlements are listed newest first. Click **Import New** on the toolbar above the list.
 
-Click on Settlement Statements.
+![The FedEx Settlements page — click Import New](img-1.png)
 
-![Settlement Statements menu](img-2.png)
+> **Tip:** You can also start an import from the **Dashboard**. Click the **Import Settlement** button in the upper right, next to the Trend selector. It opens the same upload panel.
+>
+> ![The Import Settlement button on the dashboard](img-3.png)
 
-## Step 3. Download the settlement as a CSV.
+## Step 2. Choose the business unit (if you have more than one).
 
-Find the settlement you want to work on. Download it as a CSV file.
+The **Load a New FedEx Settlement File** panel opens at the top of the page. If your company has more than one business unit, pick the one this settlement belongs to from the **Business Unit** drop-down at the top of the panel. If you have only one, there's nothing to choose.
 
-![Settlement list with download option](img-3.png)
+## Step 3. Upload the CSV file.
 
-Then click "CSV Text File" to download.
+Click **Browse...** and select the settlement CSV file, or drag the file from your computer and drop it onto the box.
 
-![CSV Text File download option](img-4.png)
+![The upload panel — click Browse... or drop the file on the box](img-2.png)
 
-## Step 4. Start the import in HaldiTech.
+HaldiTech can't import the file if:
 
-Sign in to HaldiTech. In the left menu, click **Settlements**, then **FedEx Settlements**. On the settlements toolbar, click **Import New**.
+- it isn't a **.csv** file (download it from MyGroundBiz as a CSV text file, and don't re-save it from Excel),
+- it's larger than 5 MB, or
+- it's a P&D (pickup and delivery / panel van) settlement. Only linehaul settlements can be imported.
 
-![FedEx Settlements grid with the Import New button on the toolbar](img-5.png)
+## Step 4. Confirm the import.
 
-> **Important:** If you manage more than one contract, confirm the correct company is selected in the account menu at the top right before you import.
+HaldiTech reads the file and asks you to confirm the business unit and settlement date it found, for example: *"Upload settlement file for Foghorn Linehaul - Friday, October 30, 2026?"* Click **Yes** to import it, or **Cancel** if you picked the wrong file. Nothing is saved until you click **Yes**.
 
-## Step 5. Choose the CSV file.
+If the file can't be read, you'll see a **Settlement Import Errors** message instead that explains what's wrong. Click **OK**, download the file again from MyGroundBiz, and try again.
 
-Select the settlement CSV file you downloaded from MyGroundBiz. HaldiTech imports it and adds the settlement to your list.
+## Step 5. Wait for the import to finish.
+
+A **Loadin' Up** screen shows each step of the import as it runs. Stay on the page until it finishes; most files take less than a minute.
+
+When it's done, you'll see a **Saved** message and the new settlement opens on its **Summary** tab. Use the tabs across the top (Issues, Drivers, Trucks, Fuel and more) to review the week.
+
+![A newly imported settlement opens on its Summary tab](img-4.png)
