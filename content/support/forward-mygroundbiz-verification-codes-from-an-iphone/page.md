@@ -3,7 +3,6 @@ title: "Forward MyGroundBiz verification codes from an iPhone"
 slug: "forward-mygroundbiz-verification-codes-from-an-iphone"
 tags: [Integrations, Settlements]
 summary: "Set up an iPhone Shortcuts automation that forwards only your MyGroundBiz verification-code texts to HaldiTech, so your MGB data keeps importing overnight."
-published: false
 ---
 
 # Forward MyGroundBiz verification codes from an iPhone
