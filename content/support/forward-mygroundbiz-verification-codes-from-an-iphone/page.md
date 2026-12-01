@@ -77,7 +77,7 @@ Tap **Method** (it says **GET**) and choose **POST**. **Request Body** then show
 
 ![Shortcut Input options with Content highlighted](img-10.png)
 
-## Step 9. Send who it's from.
+## Step 9. Send who the text is from.
 
 Add a second field the same way: tap **+** → **Text**, type `sender` as the key, choose **Select Variable → Shortcut Input**, then tap the bubble and choose **Sender**.
 
