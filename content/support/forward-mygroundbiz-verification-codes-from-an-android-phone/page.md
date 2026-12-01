@@ -8,7 +8,7 @@ published: false
 
 # Forward MyGroundBiz verification codes from an Android phone
 
-When MyGroundBiz (MGB) asks for a sign-in verification code, FedEx texts the code to the mobile phone on your MGB account. HaldiTech needs that code to keep importing your MGB data overnight. This guide sets up the Android phone that gets those texts so it automatically forwards **only** the verification-code texts to your private HaldiTech address, using the free **MacroDroid** app from Google Play.
+When MyGroundBiz (MGB) asks for a sign-in verification code, FedEx texts the code to the mobile phone on your MGB account. HaldiTech needs that code to keep importing your MGB data overnight. This guide sets up the Android phone that gets those texts so it automatically forwards **only** the verification-code texts to your private HaldiTech address, using the **MacroDroid** app from Google Play.
 
 You still get every code on your phone as usual. It takes about ten minutes, and you only do it once.
 
@@ -19,7 +19,7 @@ You still get every code on your phone as usual. It takes about ten minutes, and
 - **The right phone.** Use the Android phone that receives your MGB verification texts.
 - **Your private forwarding address.** In HaldiTech, go to **Account Settings → Integrations → MyGroundBiz** and click **MFA Forwarding** next to your business unit. If you haven't set it up yet, check the three boxes and click **Set Up Forwarding**. You'll see an address that starts with `https://fcssmsreceiver.azurewebsites.net/api/mgb/mfa/`.
 - **Get the address onto the phone.** The easiest way is to sign in to HaldiTech in Chrome on the phone, open the same **MFA Forwarding** screen, and tap **Copy**. Each business unit has its own address, so if you have more than one, set up one macro per business unit.
-- **MacroDroid's free version is a 7-day trial.** After 7 days, MacroDroid asks you to watch a short ad for 3 more days, or buy **MacroDroid Pro** (a one-time $7.99 at the time of writing). Forwarding stops when the free days run out, so plan on Pro to keep it running.
+- **You'll need MacroDroid Pro.** It's a one-time purchase in the app ($7.99 at the time of writing; no subscription). The free version only runs for 7 days, and forwarding stops when those days run out. You can set everything up and test it during the free days, then upgrade.
 
 > **Keep the address private.** It works like a password: anyone who has it can send codes for your business unit. Don't email or text it to anyone. If you think it was exposed, click **Regenerate Address** in HaldiTech and update the macro with the new one.
 
@@ -35,7 +35,7 @@ Open MacroDroid and tap the skip arrow at the bottom left of the intro. When it 
 
 ![Allow MacroDroid to send you notifications](img-3.png)
 
-If you see the **MacroDroid Pro** offer, tap the back arrow at the top left for now. You can upgrade later.
+Next you'll see the **MacroDroid Pro** offer. Tap **Unlock Pro** to buy it now, or tap the back arrow at the top left to buy it later from the **Upgrade** button on the home screen. Either way, upgrade before the 7 free days run out.
 
 ![The MacroDroid Pro offer, with the back arrow highlighted](img-4.png)
 
@@ -108,7 +108,7 @@ On the same **App info** screen for MacroDroid, scroll down and turn **off** **M
 **HaldiTech says it didn't get a code.**
 
 - Open MacroDroid and check the macro is switched on under **Macros**. After a code arrives, it shows when it last ran.
-- Check MacroDroid's free days haven't run out (the bar at the bottom of the home screen).
+- Check you've upgraded to MacroDroid Pro. If the bar at the bottom of the MacroDroid home screen still shows days remaining (or none left), forwarding stops when they run out.
 - Check the **Contains** text is exactly `PurpleID verification code`, and the address matches the one in HaldiTech.
 - Check Steps 8 and 9 are still set; some phone updates reset them.
 
