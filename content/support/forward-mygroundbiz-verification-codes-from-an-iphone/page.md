@@ -111,6 +111,6 @@ The automation now appears in your Automation list:
 - Check the address in the action matches the one in HaldiTech. If you regenerated it, update the action.
 - Make sure the iPhone was on and connected at the time.
 
-Using an Android phone? An Android guide is coming soon. Until then, the Android steps are on the **MFA Forwarding** screen in HaldiTech.
+Using an Android phone? See [Forward MyGroundBiz verification codes from an Android phone](/support/forward-mygroundbiz-verification-codes-from-an-android-phone).
 
 Still stuck? Email [support@halditech.com](mailto:support@halditech.com). Please never include your forwarding address in the email.

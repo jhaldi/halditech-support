@@ -3,7 +3,6 @@ title: "Forward MyGroundBiz verification codes from an Android phone"
 slug: "forward-mygroundbiz-verification-codes-from-an-android-phone"
 tags: [Integrations, Settlements]
 summary: "Set up MacroDroid on the Android phone that gets your MyGroundBiz verification texts so it forwards only those codes to HaldiTech, and your MGB data keeps importing overnight."
-published: false
 ---
 
 # Forward MyGroundBiz verification codes from an Android phone
