@@ -3,7 +3,6 @@ title: "Check a settlement against your ELD with the ELD Reconciliation tab"
 slug: "eld-reconciliation-tab"
 tags: [Settlements, ELD]
 summary: "The settlement viewer's ELD Reconciliation tab matches what FedEx paid against what your trucks actually drove, so you can find unpaid trips, trips paid to the wrong truck and mileage gaps."
-published: false
 ---
 
 # Check a settlement against your ELD with the ELD Reconciliation tab

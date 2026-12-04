@@ -3,7 +3,6 @@ title: "Locate your linehaul terminals and spot destinations"
 slug: "locate-linehaul-terminals-and-spot-destinations"
 tags: [Trucks & Locations, ELD]
 summary: "Why HaldiTech needs map coordinates for every terminal and spot, how HaLDi estimates them from your ELD, and how to check and fix them with the Locator and the Locate dialog."
-published: false
 ---
 
 # Locate your linehaul terminals and spot destinations
